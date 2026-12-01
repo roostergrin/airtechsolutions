@@ -118,8 +118,8 @@ export const siteMap = {
           })
           return routes
         } catch (e) {
-          console.warn('SITEMAP BLOG API: ' + e)
-          return []
+          // Only reached when data/posts.json is empty (ticket 102940).
+          throw new Error('SITEMAP BLOG API: no local posts and the WordPress fallback failed: ' + e.message)
         }
       }
     },

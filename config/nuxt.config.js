@@ -69,6 +69,25 @@ if (googleFonts.length > 0) {
 console.log('Theme typography:', typography)
 console.log('Google Fonts to load:', googleFonts)
 
+// Nuxt 2 catches errors thrown inside a component's fetch() (the layout,
+// navigation and block-button load data there) and still renders the page.
+// While generating, turn any server-side fetch() error into a route error so
+// `--fail-on-error` stops the build instead of deploying a page without that
+// data (ticket 102940).
+let generating = false
+const failOnFetchErrors = (renderContext) => {
+  if (!generating || renderContext.nuxt.error) { return }
+  const failed = Object.entries(renderContext.nuxt.fetch || {})
+    .filter(([, state]) => state && state._error)
+  if (failed.length) {
+    const [key, state] = failed[0]
+    renderContext.nuxt.error = {
+      statusCode: 500,
+      message: `fetch() ${key} failed: ${state._error.message || state._error}`
+    }
+  }
+}
+
 export default () => {
   const meta = setJSONData('home')
   return {
@@ -78,6 +97,7 @@ export default () => {
     },
     target: 'static',
     generate: {
+      concurrency: 5,
       async routes () {
         const dyRoutes = []
         const localPosts = getLocalPosts()
@@ -103,7 +123,8 @@ export default () => {
               })
             })
           } catch (e) {
-            console.warn('Could not fetch blog posts for route generation:', e.message)
+            // Only reached when data/posts.json is empty (ticket 102940).
+            throw new Error(`No local blog posts and the WordPress fallback failed: ${e.message}`)
           }
         }
 
@@ -113,6 +134,12 @@ export default () => {
 
         return dyRoutes
       }
+    },
+    hooks: {
+      'generate:before' () {
+        generating = true
+      },
+      'vue-renderer:ssr:context': failOnFetchErrors
     },
     head: siteHead(meta, theme),
     globalName: 'globalContent',

@@ -17,12 +17,6 @@ const emptyPageData = (slug = '') => ({
   meta: {}
 })
 
-const emptyPostsData = () => ({
-  posts: [],
-  postsPerPage: { '1': [] },
-  pageCount: 0
-})
-
 const responseArray = (response, label) => {
   if (response && Array.isArray(response.data)) {
     return response.data
@@ -147,8 +141,10 @@ export const getCustomPosts = async (customPostType, total = 100) => {
     }
     return data
   } catch (e) {
-    console.warn(`ERROR getting ${customPostType} posts: ${e}`)
-    return emptyPostsData()
+    // Content comes from data/*.json; this WordPress fallback only runs when the
+    // local data is missing. Fail the build instead of deploying empty listings
+    // (ticket 102940).
+    throw new Error(`No local ${customPostType} data and the WordPress fallback failed: ${e.message}`)
   }
 }
 
@@ -237,7 +233,7 @@ export const setData = async (slug, customPostType = 'pages') => {
 
     const dataArray = responseArray(response, `${slug} page`)
     if (!dataArray.length) {
-      return emptyPageData(slug)
+      throw new Error('no WordPress item with this slug')
     }
 
     const data = {
@@ -248,8 +244,9 @@ export const setData = async (slug, customPostType = 'pages') => {
     }
     return { ...data }
   } catch (e) {
-    console.warn(`${slug} page: ${e}`)
-    return emptyPageData(slug)
+    // Only reached when data/*.json has no entry for this slug. Fail the build
+    // instead of deploying a blank page (ticket 102940).
+    throw new Error(`${slug} ${customPostType}: no local data and the WordPress fallback failed: ${e.message}`)
   }
 }
 
