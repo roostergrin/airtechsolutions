@@ -196,7 +196,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",
@@ -1206,7 +1206,7 @@
         {
           "icon": "surface-powerwashing.png",
           "label": "Power Washing",
-          "hash": "professional-commercial-exterior-cleaning"
+          "hash": "commercial-pressure-washing"
         },
         {
           "icon": "window.png",
@@ -1705,6 +1705,83 @@
     },
     {
       "acf_fc_layout": "image_text",
+      "title": "Pressure Washing",
+      "paragraphs": [
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Sidewalks, entryways, and parking areas take the most abuse on any property, and they're the first thing residents and visitors walk across. Air Tech Solutions provides commercial pressure washing for the hard, durable surfaces that need more cleaning power than a low-pressure wash can deliver. We serve commercial properties only, with a specialty in commercial multi-family communities."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Pressure washing uses high-pressure water to lift dirt, grime, gum residue, and buildup from concrete, pavers, and similar materials that can handle the force. For siding and other sensitive finishes, we recommend soft washing instead, and we scope the right method for each area."
+        },
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Commercial pressure washing is commonly used on concrete sidewalks and building entries, courtyards and plazas, parking garage decks and ramps, dumpster enclosures, pool decks, and loading areas."
+        }
+      ],
+      "accordion": [],
+      "image": {
+        "src": "https://d20dg8rmreapkm.cloudfront.net/service-guides/exterior-surface-clean.jpg",
+        "webp": "https://d20dg8rmreapkm.cloudfront.net/service-guides/exterior-surface-clean.webp",
+        "alt": "Pressure washing a commercial sidewalk",
+        "aria_hidden": false,
+        "bgColor": "",
+        "imageBackground": false,
+        "addLoader": false,
+        "objectPosition": "",
+        "forceAlt": "",
+        "loading_mask": "",
+        "image_selection_hints": {
+          "context_category": "Services"
+        }
+      },
+      "video": {
+        "type": "embedded",
+        "src": ""
+      },
+      "buttons": [
+        {
+          "button": {
+            "type": "nuxt",
+            "style": "primary",
+            "label": "LEARN MORE",
+            "aria_label": "Learn more about Pressure Washing",
+            "href": "",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
+            "hash": "",
+            "external": false,
+            "include_icon": false,
+            "icon": "",
+            "color": ""
+          }
+        }
+      ],
+      "component_options": {
+        "hash": "commercial-pressure-washing",
+        "component_padding": "half",
+        "component_margins": "none",
+        "hide_component": false
+      },
+      "reverse": true,
+      "has_buttons": true,
+      "has_accordion": false,
+      "is_dynamic": false,
+      "use_video": false,
+      "large_image": false,
+      "has_background": false,
+      "background": "bg1",
+      "linear_gradient": "",
+      "add_texture": false,
+      "large_title": false,
+      "title_color": "text",
+      "title_underline_color": "none"
+    },
+    {
+      "acf_fc_layout": "image_text",
       "title": "Dryer Vent Cleaning",
       "paragraphs": [
         {
@@ -1766,7 +1843,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1843,7 +1920,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1920,7 +1997,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1997,7 +2074,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2074,7 +2151,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2152,7 +2229,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2900,7 +2977,7 @@
       "title": "Why Choose Air Tech Solutions",
       "paragraphs": [
         {
-          "text": "We own and operate our own cleaning drone, along with the full range of equipment to support it, so we handle complex properties in-house without subcontracting the work. Our team is trained, certified, and fully insured, and we have been serving New England's property managers since 2012. Whatever the height or layout of your building, we have the tools and experience to get it clean safely and efficiently."
+          "text": "We own and operate our own cleaning drone, along with the full range of equipment to support it, so we handle complex properties in-house without subcontracting the work. Our team is trained, certified, and fully insured, and we have been serving New England's property managers since 2010. Whatever the height or layout of your building, we have the tools and experience to get it clean safely and efficiently."
         }
       ],
       "component_options": {
@@ -3640,7 +3717,7 @@
           "text": "Our approach is straightforward: we scope your exterior cleaning needs based on what the property is exposed to (traffic film, organic growth, seasonal buildup), what materials you’re maintaining, and what access constraints exist on-site. Then we recommend a practical path—whether that means a single project cleaning or a repeating maintenance cadence—so your exterior doesn’t swing between “brand new” and “overdue.”"
         },
         {
-          "text": "<strong>What professional commercial exterior cleaning can include</strong><br>Depending on your building and goals, an exterior cleaning scope may include:<br>• Exterior soft washing for algae, mildew, and grime on appropriate surfaces<br>• Exterior window washing for clearer glass and a cleaner appearance at common areas and entrances<br>• Gutter and downspout clearing to help restore drainage and reduce overflow conditions"
+          "text": "<strong>What professional commercial exterior cleaning can include</strong><br>Depending on your building and goals, an exterior cleaning scope may include:<br>• Exterior soft washing for algae, mildew, and grime on appropriate surfaces<br>• <a href=\"https://www.airtechsolutions.com/commercial-pressure-washing-boston-west-newton-ma\">Commercial pressure washing</a> for sidewalks, entryways, and parking garages<br>• Exterior window washing for clearer glass and a cleaner appearance at common areas and entrances<br>• Gutter and downspout clearing to help restore drainage and reduce overflow conditions"
         },
         {
           "text": "This “one partner” approach helps property teams reduce vendor stacking, simplify scheduling, and coordinate site access more efficiently—especially on large or complex properties."
@@ -3884,7 +3961,7 @@
           "text": "When commercial exteriors start showing algae, mildew, and environmental buildup, property managers have two competing priorities: get the building looking clean again—and avoid damaging finishes in the process. Air Tech Solutions provides commercial exterior soft washing as a low-pressure cleaning option designed to safely remove organic growth and grime from appropriate exterior surfaces. We serve commercial properties only, with a specialty in commercial multi-family communities."
         },
         {
-          "text": "<strong>What soft washing is (and why it’s different)</strong><br>Soft washing is a low-pressure method that uses professionally applied cleaning solutions to break down organic growth and surface contaminants, followed by a controlled rinse. This approach is often preferred when surfaces are sensitive or when higher pressure could cause unwanted effects (like forcing water where it shouldn’t go or leaving uneven visual results)."
+          "text": "<strong>What soft washing is (and why it’s different)</strong><br>Soft washing is a low-pressure method that uses professionally applied cleaning solutions to break down organic growth and surface contaminants, followed by a controlled rinse. This approach is often preferred when surfaces are sensitive or when higher pressure could cause unwanted effects (like forcing water where it shouldn’t go or leaving uneven visual results). For concrete walkways, parking garages, and other hard surfaces, we use <a href=\"https://www.airtechsolutions.com/commercial-pressure-washing-boston-west-newton-ma\">commercial pressure washing</a> instead."
         },
         {
           "text": "<strong>What we can soft wash</strong><br>Scope depends on your building materials and access, but commercial soft washing is commonly used on:<br>• Building façades where organic growth is visible<br>• Exterior common-area surfaces exposed to shade and moisture<br>• Garage exteriors and other large exterior surfaces that collect buildup over time"
@@ -4075,6 +4152,283 @@
           "og_meta": {
             "title": "Commercial Exterior Soft Washing in Boston & West Newton MA",
             "description": "Enhance your commercial property's curb appeal with commercial exterior soft washing in Boston and West Newton, MA. Refresh exterior surfaces and remove stubborn outdoor buildup.",
+            "image": "https://d1tbkv3r7iprho.cloudfront.net/standard/777737047_Industrial_building_with_large_solar_panel_install.jpg"
+          }
+        }
+      }
+    }
+  ],
+  "commercial-pressure-washing-boston-west-newton-ma": [
+    {
+      "acf_fc_layout": "hero",
+      "title": "Commercial Pressure Washing in Boston & West Newton, MA",
+      "text": "",
+      "button": {
+        "type": "nuxt",
+        "style": "primary",
+        "label": "Contact Us",
+        "aria_label": "Contact Us at Air Tech Solutions",
+        "href": "",
+        "path": "/contact",
+        "hash": "",
+        "external": false,
+        "include_icon": false,
+        "icon": "",
+        "color": ""
+      },
+      "media_type": "image",
+      "image": {
+        "src": "https://d1tbkv3r7iprho.cloudfront.net/AdobeStock_48870887.jpeg",
+        "webp": "https://d1tbkv3r7iprho.cloudfront.net/AdobeStock_48870887.webp",
+        "alt": "Technician pressure washing the walkway outside a commercial building",
+        "aria_hidden": false,
+        "bgColor": "",
+        "imageBackground": false,
+        "addLoader": false,
+        "objectPosition": "center",
+        "forceAlt": "",
+        "loading_mask": "",
+        "image_selection_hints": {
+          "context_category": "Service Hero",
+          "adobe_stock_id": "48870887"
+        }
+      },
+      "video": {
+        "src": "",
+        "webm": "",
+        "title": ""
+      },
+      "small": false
+    },
+    {
+      "acf_fc_layout": "block_text_simple",
+      "title": "",
+      "paragraphs": [
+        {
+          "text": "Sidewalks, entryways, and parking areas take the most abuse on any property, and they're the first thing residents and visitors walk across. Air Tech Solutions provides commercial pressure washing for the hard, durable surfaces that need more cleaning power than a low-pressure wash can deliver, from concrete walkways to garage decks. We serve commercial properties only, with a specialty in commercial multi-family communities."
+        },
+        {
+          "text": "<strong>What pressure washing is (and when we use it)</strong><br>Pressure washing uses high-pressure water to physically lift dirt, grime, gum residue, and buildup from hard surfaces. It's the right tool for concrete, pavers, and similar materials that can handle the force. For siding, painted finishes, and other sensitive surfaces, we recommend <a href=\"https://www.airtechsolutions.com/commercial-soft-washing-boston-west-newton-ma\">commercial exterior soft washing</a> instead. Many properties need both, and we'll scope the right method for each area so nothing gets damaged by the wrong approach."
+        },
+        {
+          "text": "<strong>What we can pressure wash</strong><br>Scope depends on your surfaces, condition, and access, but commercial pressure washing is commonly used on:<br>• Concrete sidewalks, walkways, and building entries<br>• Courtyards, plazas, and other shared outdoor spaces<br>• Parking garage decks, ramps, and stairwells<br>• Dumpster enclosures and trash collection areas<br>• Pool decks and patios<br>• Loading areas and service entrances"
+        },
+        {
+          "text": "Results depend on surface type, age, condition, and how deep the staining goes. Some stains, like old oil, rust, or set-in gum, may not fully lift, and we'll set expectations clearly during scoping so you know what to expect before work begins."
+        },
+        {
+          "text": "<strong>Protecting your surfaces</strong><br>More pressure isn't always better. Too much force can etch concrete, wear down joints, or push water where it shouldn't go. Our crews match pressure and technique to each surface, keep water away from doors, vents, and windows, and switch to a gentler method when an area calls for it."
+        },
+        {
+          "text": "<strong>Equipment and access for complex properties</strong><br>Large properties often require more than a hose and a ladder. We own and operate specialized equipment that supports efficient service on large and complex sites. When needed, access planning may involve boom lifts or rope access so we can safely and effectively reach higher elevations and difficult areas."
+        },
+        {
+          "text": "<strong>Coordination and disruption control</strong><br>Pressure washing projects are staged to reduce disruption. We coordinate with property management on water availability, foot traffic and parking, and occupant notifications (as needed), and we work garages in sections so parking stays available. If certain sections can't be accessed safely at time of service, those areas are documented and excluded rather than rushed."
+        },
+        {
+          "text": "<strong>Service area</strong><br>We service commercial properties within a 100-mile radius of Boston/West Newton, including Newton, Cambridge, Brookline, Watertown, Waltham, Somerville, Medford, Dedham, Needham, Norwood, Quincy, Woburn, Burlington, Lexington, Framingham, and Marlborough (and surrounding areas)."
+        }
+      ],
+      "component_options": {
+        "hash": "service-details",
+        "component_padding": "half",
+        "component_margins": "none",
+        "hide_component": false
+      },
+      "large_title": false,
+      "center_title": false,
+      "one_column": true,
+      "add_texture": false,
+      "background": "",
+      "linear_gradient": ""
+    },
+    {
+      "acf_fc_layout": "accordion",
+      "title": "Commercial Pressure Washing FAQs",
+      "paragraphs": [
+        {
+          "has_heading": false,
+          "heading": "",
+          "text": "Common questions about commercial pressure washing for commercial properties."
+        }
+      ],
+      "accordion": [
+        {
+          "header": "What's the difference between pressure washing and soft washing?",
+          "paragraphs": [
+            {
+              "text": "Pressure washing uses high-pressure water for hard surfaces like concrete; soft washing uses low pressure and cleaning solutions for siding and other sensitive finishes. We'll recommend the right method for each surface during scoping."
+            }
+          ],
+          "has_media": false,
+          "media_type": "image",
+          "image": {
+            "src": "",
+            "webp": "",
+            "alt": "",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "video": {
+            "type": "embedded",
+            "src": ""
+          }
+        },
+        {
+          "header": "Will all staining be removed?",
+          "paragraphs": [
+            {
+              "text": "Results depend on surface type and staining severity; some stains, like old oil or rust, may not fully lift. We'll set clear expectations during scoping."
+            }
+          ],
+          "has_media": false,
+          "media_type": "image",
+          "image": {
+            "src": "",
+            "webp": "",
+            "alt": "",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "video": {
+            "type": "embedded",
+            "src": ""
+          }
+        },
+        {
+          "header": "Can you work around residents and parking?",
+          "paragraphs": [
+            {
+              "text": "Yes. We stage work by section and coordinate notices and timing with your property team to keep walkways and parking usable."
+            }
+          ],
+          "has_media": false,
+          "media_type": "image",
+          "image": {
+            "src": "",
+            "webp": "",
+            "alt": "",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "video": {
+            "type": "embedded",
+            "src": ""
+          }
+        },
+        {
+          "header": "Do you clean single-family homes?",
+          "paragraphs": [
+            {
+              "text": "No—commercial properties only."
+            }
+          ],
+          "has_media": false,
+          "media_type": "image",
+          "image": {
+            "src": "",
+            "webp": "",
+            "alt": "",
+            "aria_hidden": false,
+            "bgColor": "",
+            "imageBackground": false,
+            "addLoader": false,
+            "objectPosition": "",
+            "forceAlt": "",
+            "loading_mask": "",
+            "image_selection_hints": null
+          },
+          "video": {
+            "type": "embedded",
+            "src": ""
+          }
+        }
+      ],
+      "component_options": {
+        "hash": "faqs",
+        "component_padding": "half",
+        "component_margins": "none",
+        "hide_component": false
+      }
+    },
+    {
+      "acf_fc_layout": "multi_use_banner",
+      "title": "Ready to schedule service?",
+      "content_block": "text_block",
+      "text": "",
+      "social_links": [],
+      "email": "",
+      "button": {
+        "type": "nuxt",
+        "style": "primary",
+        "label": "Schedule Now",
+        "aria_label": "Schedule Now with Air Tech Solutions",
+        "href": "",
+        "path": "/contact",
+        "hash": "",
+        "external": false,
+        "include_icon": false,
+        "icon": "",
+        "color": ""
+      },
+      "component_options": {
+        "hash": "",
+        "component_padding": "half",
+        "component_margins": "none",
+        "hide_component": false
+      },
+      "background_type": "has_background",
+      "background": "bg2",
+      "add_texture": false,
+      "linear_gradient": "",
+      "image": {
+        "src": "https://d1tbkv3r7iprho.cloudfront.net/standard/777737047_Industrial_building_with_large_solar_panel_install.jpg",
+        "webp": "https://d1tbkv3r7iprho.cloudfront.net/standard/777737047_Industrial_building_with_large_solar_panel_install.webp",
+        "alt": "Commercial pressure washing on a commercial property",
+        "aria_hidden": false,
+        "bgColor": "",
+        "imageBackground": false,
+        "addLoader": false,
+        "objectPosition": "center",
+        "forceAlt": "",
+        "loading_mask": "",
+        "image_selection_hints": {
+          "context_category": "Services"
+        }
+      },
+      "reversed": false,
+      "centered": true,
+      "large_title": true,
+      "text_color": "primary"
+    },
+    {
+      "seo": {
+        "page_title": "Commercial Pressure Washing in Boston & West Newton MA",
+        "page_description": "Commercial pressure washing for sidewalks, entryways, parking garages and other hard surfaces at multi-family and commercial properties in Boston & West Newton, MA.",
+        "page_keywords": "commercial pressure washing Boston MA; commercial power washing Greater Boston; concrete cleaning commercial property; parking garage pressure washing; sidewalk cleaning West Newton",
+        "additional_settings": false,
+        "social_meta": {
+          "og_meta": {
+            "title": "Commercial Pressure Washing in Boston & West Newton MA",
+            "description": "Commercial pressure washing for sidewalks, entryways, parking garages and other hard surfaces at multi-family and commercial properties in Boston & West Newton, MA.",
             "image": "https://d1tbkv3r7iprho.cloudfront.net/standard/777737047_Industrial_building_with_large_solar_panel_install.jpg"
           }
         }
@@ -5678,7 +6032,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",
@@ -5964,7 +6318,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",
@@ -6250,7 +6604,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",
@@ -6536,7 +6890,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",
@@ -6822,7 +7176,7 @@
           "add_button": true,
           "button": {
             "button_type": "nuxt_link",
-            "path": "/professional-commercial-exterior-cleaning-boston-ma",
+            "path": "/commercial-pressure-washing-boston-west-newton-ma",
             "hash": "",
             "href": "",
             "label": "Learn More",

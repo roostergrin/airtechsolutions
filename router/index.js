@@ -70,6 +70,10 @@ const router = [
         path: '/commercial-soft-washing-boston-west-newton-ma'
       },
       {
+        name: 'Pressure Washing',
+        path: '/commercial-pressure-washing-boston-west-newton-ma'
+      },
+      {
         name: 'Drone Cleaning',
         path: '/commercial-drone-cleaning-boston-west-newton-ma'
       },
