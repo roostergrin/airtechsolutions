@@ -1,13 +1,15 @@
-.block-post-pagination(v-if='pageCount > 1')
+nav.block-post-pagination(v-if='pageCount > 1' aria-label='Pagination')
   .block-post-pagination__container
-    nuxt-link.block-post-pagination__ctrl(:class='{ "block-post-pagination__ctrl--show": $route.params.page > 1 }' :to='{ name: $route.name, params: { page: "1" } }' tabindex='0')
+    nuxt-link.block-post-pagination__ctrl(:class='{ "block-post-pagination__ctrl--show": currentPage > 1 }' :to='pagePath(currentPage - 1)' :tabindex='currentPage > 1 ? 0 : -1' aria-label='Previous page')
       BaseIcon.block-post-pagination__back(name='caret')
     nuxt-link.block-post-pagination__number(
-        v-for='(num, i) in pageCount'
-        :key='"page " + i'
-        :to='{ name: $route.name , params: { page: String(i + 1) } }'
-        :class='{ "block-post-pagination__number--active":  $route.params.page === String(i + 1) }'
-        tabindex='0'
-        v-html='i + 1')
-    nuxt-link.block-post-pagination__ctrl(:class='{ "block-post-pagination__ctrl--show": $route.params.page < pageCount }' :to='{ name: $route.name, params: { page: String(pageCount) } }' tabindex='0')
+        v-for='num in pageCount'
+        :key='"page " + num'
+        :to='pagePath(num)'
+        :class='{ "block-post-pagination__number--active": currentPage === num }'
+        :aria-current='currentPage === num ? "page" : null'
+        :aria-label='"Page " + num'
+        exact
+        v-html='num')
+    nuxt-link.block-post-pagination__ctrl(:class='{ "block-post-pagination__ctrl--show": currentPage < pageCount }' :to='pagePath(currentPage + 1)' :tabindex='currentPage < pageCount ? 0 : -1' aria-label='Next page')
       BaseIcon.block-post-pagination__forward(name='caret')
