@@ -98,6 +98,9 @@ export default () => {
     target: 'static',
     generate: {
       concurrency: 5,
+      // Drone cleaning is paused: skip building its page so it is not
+      // re-uploaded on deploy. Remove this line when the service is restored.
+      exclude: ['/commercial-drone-cleaning-boston-west-newton-ma'],
       async routes () {
         const dyRoutes = []
         const localPosts = getLocalPosts()
