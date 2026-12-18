@@ -20,7 +20,9 @@ export default {
     return { props }
   },
   head () {
-    return setMeta(this.props, this.$route.path)
+    // Drone cleaning is temporarily paused: the page stays deployed so it can
+    // be restored, but is kept out of the index, nav, sitemap and llms.txt.
+    return setMeta(this.props, this.$route.path, { noindex: true })
   }
 }
 </script>

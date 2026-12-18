@@ -20,7 +20,8 @@ const SITE_URL = 'https://www.airtechsolutions.com'
 const EXTRA_PAGE_ROUTES = ['/accessibility', '/privacy-policy']
 
 // Utility pages that exist but should never be advertised to crawlers.
-const EXCLUDED_ROUTES = ['/thank-you', '/404', '/marketing']
+// The drone cleaning page is noindexed while that service is paused.
+const EXCLUDED_ROUTES = ['/thank-you', '/404', '/marketing', '/commercial-drone-cleaning-boston-west-newton-ma']
 
 const readJSON = (fileName, fallback) => {
   const filePath = path.join(ROOT, 'data', fileName)

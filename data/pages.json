@@ -295,7 +295,7 @@
       "title": "Expert Services for Your Properties",
       "paragraphs": [
         {
-          "text": "From multi-family communities and office buildings to hotels, hospitals, and industrial facilities, we deliver exterior cleaning, ventilation, and air quality services built around the properties we serve. Every property type comes with its own demands, and we tailor our approach to fit how your building is used and what your tenants and residents expect. Because we own and operate all of our own equipment, from industrial soft washing systems to boom lifts, drones, and rope access gear, we handle large and complex properties in-house without subcontracting the work."
+          "text": "From multi-family communities and office buildings to hotels, hospitals, and industrial facilities, we deliver exterior cleaning, ventilation, and air quality services built around the properties we serve. Every property type comes with its own demands, and we tailor our approach to fit how your building is used and what your tenants and residents expect. Because we own and operate all of our own equipment, from industrial soft washing systems to boom lifts and rope access gear, we handle large and complex properties in-house without subcontracting the work."
         },
         {
           "text": "Our team is trained, certified, and fully insured, and we work with clear communication and minimal disruption to the people who live and work in your buildings. Whatever your property needs to look its best and stay well maintained, we have the equipment and expertise to get it done right the first time."
@@ -847,16 +847,6 @@
           "add_button": false
         },
         {
-          "title": "Lucid Sherpa Cleaning Drone",
-          "image": {
-            "src": "https://d20dg8rmreapkm.cloudfront.net/about/cleaning-drone-2.jpg",
-            "webp": "https://d20dg8rmreapkm.cloudfront.net/about/cleaning-drone-2.webp",
-            "alt": "Lucid Sherpa cleaning drone used for exterior cleaning support"
-          },
-          "text": "Exterior cleaning support from the air for select applications.",
-          "add_button": false
-        },
-        {
           "title": "MIO Rolling Roof Rig",
           "image": {
             "src": "https://d20dg8rmreapkm.cloudfront.net/about/rolling-roof-3.jpg",
@@ -1379,7 +1369,7 @@
         "hash": "commercial-drone-cleaning",
         "component_padding": "half",
         "component_margins": "none",
-        "hide_component": false
+        "hide_component": true
       },
       "reverse": false,
       "has_buttons": true,
@@ -1393,7 +1383,8 @@
       "add_texture": false,
       "large_title": false,
       "title_color": "text",
-      "title_underline_color": "none"
+      "title_underline_color": "none",
+      "hide_component": true
     },
     {
       "acf_fc_layout": "image_text",
@@ -1458,7 +1449,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1535,7 +1526,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1612,7 +1603,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1689,7 +1680,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1766,7 +1757,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1843,7 +1834,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1920,7 +1911,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -1997,7 +1988,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2074,7 +2065,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2151,7 +2142,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": false,
+      "reverse": true,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,
@@ -2229,7 +2220,7 @@
         "component_margins": "none",
         "hide_component": false
       },
-      "reverse": true,
+      "reverse": false,
       "has_buttons": true,
       "has_accordion": false,
       "is_dynamic": false,

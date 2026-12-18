@@ -37,7 +37,8 @@ const extraPageRoutes = ['/accessibility', '/privacy-policy']
 
 // Noindexed utility and paid-traffic landing pages that must stay out of the
 // sitemap. Kept in step with EXCLUDED_ROUTES in scripts/generate-seo-files.js.
-const excludedPageRoutes = ['/thank-you', '/404', '/marketing']
+// The drone cleaning page is noindexed while that service is paused.
+const excludedPageRoutes = ['/thank-you', '/404', '/marketing', '/commercial-drone-cleaning-boston-west-newton-ma']
 
 const getLocalPageRoutes = () => {
   const pages = getLocalContent('pages.json')
